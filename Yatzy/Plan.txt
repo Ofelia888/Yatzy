@@ -1,0 +1,43 @@
+Rules:
+- 5 dice
+- 3 possible rolls per round
+- After each roll a player can save any of the dice and reroll the remaining
+- Scorecard contains 13 different category boxes
+- Each category can only be submitted to by a given player once
+	- 1's
+	- 2's
+	- 3's
+	- 4's
+	- 5's
+	- 6's
+	- Bonus
+	- 1 pair
+	- 2 pairs
+	- 3 of a kind
+	- 4 of a kind
+	- Small straight (4 sequential dice)
+	- Big straight (5 sequential dice)
+	- House (3 of a kind + a pair)
+	- Chance (sum of all dice)
+	- Yatzy (all the same)
+- Score is submitted after each round
+- Game complete after 13 rounds of each player (filling the scarecard)
+- Victory determined by sum of points
+
+What I need:
+- Scorecard (one for each player)
+	- 13 categories (use string list with category name)
+	- Score manager (use a dictionary with category key and score value)
+
+- Dice roller
+	- 5 dice (use list to save set of dice)
+	- Random roll function (returns set of 5 random values from 1-6)
+	- Reroll function (takes parameters indicating which dice to keep and which to reroll, then returns new set)
+
+- Turn manager (uses 2 scorecards and a dice roller, handles player input)
+	- Turn loop using dice roller and scorecard
+		- Reroll selector
+		- Category selector (only available categories)
+		- Victory checker
+
+- Program initializes the objects
